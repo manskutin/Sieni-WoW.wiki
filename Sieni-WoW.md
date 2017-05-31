@@ -3,4 +3,5 @@ We are a full featured _MMORPG_ platform with a focus on World of Warcraft: **Wr
 _**Joining**_
 
 You can create an account [HERE](http://sieni.net/)
+
 [Discord](https://discord.gg/J6G6jd8)
